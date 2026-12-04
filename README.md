@@ -1,74 +1,48 @@
 # Hi, I'm Vivek Shyam M 👋
 
-### Hosting & Infrastructure Support | Linux & Windows Server Administration | Automation | Monitoring & Reliability
+**L2 Hosting & Server Support Engineer** | cPanel/WHM · Plesk · Linux & Windows · DNS & Email | Hosting automation with Python & Bash
 
-I'm an infrastructure and server operations professional with **5+ years of experience** supporting production Linux and Windows environments across web hosting, VPS, bare-metal, and cloud infrastructure.
+I've spent 6+ years at web hosting providers (currently **UltaHost**, previously **Newfold Digital – Bluehost and HostGator**), keeping customer websites, servers and email running across shared, VPS, dedicated and cloud hosting.
 
-I currently work as an **L2 Support Specialist at UltaHost**, where I troubleshoot and manage production infrastructure involving servers, networking, web services, databases, DNS, email systems, hosting platforms, and application performance.
+- Manage and troubleshoot **100+ production Linux and Windows servers**
+- Migrated **1,500+ hosting accounts with zero downtime**
+- Handled **50–60 technical cases a day at 97% SLA compliance**
 
-My current engineering journey focuses on combining this infrastructure foundation with **automation, observability, DevOps, and Site Reliability Engineering practices** through hands-on projects.
+💼 **Open to full-time hosting support roles and freelance work:** server and website migrations, cPanel/WHM, Plesk and HestiaCP administration, email deliverability (SPF, DKIM, DMARC), DNS troubleshooting, server hardening, and WordPress hosting issues.
 
-## 🛠️ Core Areas
+## 🛠️ Skills
 
-- **Infrastructure:** Linux, Windows Server, VPS, Bare Metal, Virtualization
-- **Hosting:** cPanel/WHM, Plesk, HestiaCP, NGINX, Apache
-- **Networking:** TCP/IP, DNS, routing, connectivity troubleshooting
-- **Email:** SMTP, IMAP, MX, SPF, DKIM, DMARC
-- **Databases:** MySQL, PostgreSQL
-- **Automation:** Bash, Python
-- **Cloud & IaC:** AWS, Terraform
-- **Operations:** Monitoring, Incident Response, Root Cause Analysis, Performance Troubleshooting
+| Area | Tools |
+|---|---|
+| Control panels | cPanel/WHM, Plesk, HestiaCP, aaPanel, CyberPanel |
+| Web servers | Apache, NGINX, LiteSpeed/OpenLiteSpeed, PHP-FPM, SSL/TLS |
+| Email & DNS | SMTP, IMAP, POP, MX, SPF, DKIM, DMARC, DNS |
+| Servers | Linux (Ubuntu, Debian, AlmaLinux, Rocky, RHEL), Windows Server, Proxmox, AWS |
+| Databases | MySQL/MariaDB, PostgreSQL |
+| Automation | Bash, Python, Node.js, Git, Terraform |
 
-## 🚀 Current Engineering Focus
+## 🔧 Hosting Automation Projects
 
-I'm progressively turning what I learn into practical engineering projects rather than treating courses and certifications as the end goal.
+### [PHP Patch Updater](https://github.com/vsm524565/php-patch-updater) · v1.0.1
 
-My current focus includes:
+Detects the hosting panel (cPanel, aaPanel, CyberPanel, HestiaCP) or package manager and safely applies PHP patch updates, with planning by default, SHA-256-verified backends and supervised apply. Validated across 7 environments.
+*Python · Bash*
 
-- Python for infrastructure automation
-- Monitoring and observability
-- Reliability engineering and SRE practices
-- Infrastructure automation
-- CI/CD and deployment workflows
-- Containers and orchestration
-- Infrastructure as Code
+### [Developer Server Setup Assistant (DSSA)](https://github.com/vsm524565/developer-server-setup-assistant) · v0.5.0
 
-## 🔧 Projects
+Prepares Linux servers for website and application hosting over SSH: discovers the OS and control panel, installs the selected web stack, manages swap and reports readiness. Node.js frontend, Python bridge and Bash/SSH engine; 39 applications and 96 supported variants.
+*Python · Bash · Node.js*
 
-### PHP Patch Updater
+### [Secret Share](https://github.com/vsm524565/secret-share)
 
-A released server-local PHP maintenance tool using a **Python launcher and Bash backends**. The launcher detects the hosting panel, downloads backends from a pinned commit, verifies SHA-256 checksums, and runs planning or supervised patch updates.
+Browser-encrypted (AES-GCM) secret sharing with passphrases, expiry, revocation and reveal limits enforced by SQLite. Deployed with DSSA.
+*JavaScript · Node.js · SQLite*
 
-- Covers documented aaPanel, CyberPanel, Hestia, cPanel, and conventional APT/DNF environments.
-- Launcher planning validated across **seven environments**.
-- Actual backend package upgrades validated in **four VM scenarios**, with configuration preservation, module comparisons, and applicable service checks.
-- Retains maintenance logs and configuration backups while cleaning up downloaded backends.
+### InfraGuard · in progress (private)
 
-**Status:** Released — v1.0.1. Tested scope and known limitations are documented.
-
-[Repository](https://github.com/vsm524565/php-patch-updater) · [Release v1.0.1](https://github.com/vsm524565/php-patch-updater/releases/tag/v1.0.1)
-
-### InfraGuard
-
-A modular infrastructure monitoring and reliability project I'm developing to explore practical server monitoring, health checks, incident detection, automation, and reliability engineering.
-
-**Status:** Active development — repository currently private while the architecture and core backend are being developed.
-
-More engineering projects will be published here as they reach a documented and tested state.
-
-## 🧭 Engineering Approach
-
-My learning and project workflow follows a simple principle:
-
-**Learn → Build → Break/Test → Document → Publish → Explain**
-
-I aim to understand not only how a technology works, but also how it behaves during failures and how it can be operated reliably in real infrastructure environments.
+Server monitoring and health checks built from day-to-day hosting operations.
 
 ## 🌐 Connect
 
-- **Portfolio:** https://vivekshyamm.com
-- **LinkedIn:** https://www.linkedin.com/in/vivek-shyam-m
-
----
-
-*Building on production infrastructure experience with automation, observability, and reliability engineering.*
+- Portfolio: https://vivekshyamm.com
+- LinkedIn: https://www.linkedin.com/in/vivek-shyam-m
